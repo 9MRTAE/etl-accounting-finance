@@ -1,0 +1,11 @@
+# prefect.yaml — etl-flowaccount (Prefect v3)
+# Deployment is handled by deploy.py (flow.deploy() Python API).
+# This file documents project metadata and pull step for Kubernetes workers.
+
+name: etl-flowaccount
+prefect-version: "3.*"
+
+# pull: image is self-contained — no git clone needed at runtime.
+pull: []
+
+deployments: []
